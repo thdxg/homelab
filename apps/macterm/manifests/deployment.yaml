@@ -33,7 +33,7 @@ spec:
               app: macterm-website
       containers:
         - name: website
-          image: ghcr.io/macterm/website:20261202-071307-b230087 # {"$imagepolicy": "macterm:website"}
+          image: ghcr.io/macterm/website:20261202-162757-4a58938 # {"$imagepolicy": "macterm:website"}
           ports:
             - containerPort: 3000
           readinessProbe:
